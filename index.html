@@ -215,6 +215,10 @@ main{min-width:0;padding-bottom:2rem}
 .poster-btn{display:block;width:100%;padding:.4rem;border:1px solid #D3D9E8;border-radius:12px;background:#fff;cursor:zoom-in;line-height:0}
 .poster-btn img{width:100%;height:auto;display:block;border-radius:6px}
 .poster-btn:hover{border-color:var(--thread-colour)}
+.proj-video{display:block;width:100%;aspect-ratio:16/9;height:auto;border:1px solid #D3D9E8;border-radius:12px;background:#fff}
+.poster-row{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;align-items:center;margin-top:1.1rem}
+.poster-row p{font-size:.92rem}
+.poster-row .fig-hint{margin-top:.3rem;font-size:.82rem}
 .fig-hint{font-size:.82rem;color:var(--ink-2);margin-top:.6rem}
 .proj-meta{display:flex;align-items:center;gap:.5rem;font-size:.86rem;color:var(--ink-2)}
 .proj-meta::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--thread-colour);flex:none}
@@ -413,7 +417,8 @@ dialog button:hover{background:#E7EBF5}
       <!-- NEWS: newest first. To add an item, copy one <li> line to the top and edit the date and text. -->
       <div class="news" tabindex="0" role="region" aria-label="News, newest first">
         <ul>
-          <li><span class="date">2026:</span>&#128196; Our paper &ldquo;Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering&rdquo; (TRACE) was accepted at the <b>Interpretability4Discovery Workshop @ NeurIPS 2026</b>.</li>
+          <li><span class="date">Dec 2026:</span>&#127942; Our growth cessation study was nominated for the <b>Thomas E. Whitecloud Award</b> for Best Basic Science/Translational Research Paper at <b>IMAST 2027</b>. The winner will be announced after the presentation at IMAST.</li>
+          <li><span class="date">2026:</span>&#128196; Our paper &ldquo;Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering&rdquo; (TRACE) was accepted at the <b>Interpretability4Discovery Workshop @ NeurIPS 2026</b>, where I presented it as a poster. <a href="#research" data-goto-thread="phenotyping">Watch the video and see the poster</a>.</li>
           <li><span class="date">Jan 2026:</span>&#127942; <b>Second place poster award</b> at the <b>State of Science Meeting, Shriners Children&rsquo;s</b>.</li>
           <li><span class="date">Oct 2025:</span>&#127942; <b>First place poster award</b> at the <b>NSF AIVO Summit for AI Institutes Leadership</b>.</li>
           <li><span class="date">Sep 2025:</span>&#127942; Our collagen X biomarker study received the <b>John H. Moe Award</b> for Best Basic Science/Translational Research Poster at the <b>Scoliosis Research Society (SRS) Annual Meeting</b>.</li>
@@ -470,7 +475,7 @@ dialog button:hover{background:#E7EBF5}
             <dl class="qa">
               <div><dt>Question</dt><dd>How much growth does this child have left? Bracing decisions depend on it, but today&rsquo;s maturity scores are population-based and retrospective.</dd></div>
               <div><dt>Approach</dt><dd>A survival model that reads each patient&rsquo;s irregular clinic history, static features, and the collagen X (CXM) blood biomarker, and predicts time to growth cessation from any landmark age.</dd></div>
-              <div><dt>Recognition</dt><dd>John H. Moe Award at SRS (Sep 2025), first place at the NSF AIVO Summit (Oct 2025), second place at the Shriners State of Science Meeting (Jan 2026).</dd></div>
+              <div><dt>Recognition</dt><dd>Nominated for the Thomas E. Whitecloud Award at IMAST 2027 (Dec 2026). John H. Moe Award at SRS (Sep 2025), first place at the NSF AIVO Summit (Oct 2025), second place at the Shriners State of Science Meeting (Jan 2026).</dd></div>
             </dl>
           </div>
         </article>
@@ -483,8 +488,8 @@ dialog button:hover{background:#E7EBF5}
               <p class="pub-title">Personalized Prediction of Growth Cessation in Adolescents with Idiopathic Scoliosis Using Longitudinal Clinical Data and a Type X Collagen Biomarker: A Prospective Cohort Study</p>
               <!-- TODO: confirm author order -->
               <p class="pub-authors"><b>Asal Roudbari</b>, Michelle C. Welborn, Susan Sienko, BLISS Study Group, Reza Zandehshahvar, Pascal Van Hentenryck</p>
-              <p class="pub-venue"><i>Clinical Orthopaedics and Related Research (CORR)</i>, journal article</p>
-              <div class="pub-meta"><span class="status">Under review</span></div>
+              <p class="pub-venue"><i>Clinical Orthopaedics and Related Research (CORR)</i>, journal article. Same study selected for IMAST 2027.</p>
+              <div class="pub-meta"><span class="status">Under review</span><span class="badge">Nominated, Thomas E. Whitecloud Award, Best Basic Science/Translational Research Paper (IMAST 2027)</span></div>
             </div>
           </li>
           <li class="pub">
@@ -521,13 +526,23 @@ dialog button:hover{background:#E7EBF5}
       <div class="thread" data-thread="phenotyping">
         <article class="project">
           <div>
-            <button class="poster-btn" data-cap="Poster: Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering.">
-              <img src="images/poster-trace.webp" width="1700" height="1133" alt="Research poster: Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering">
-            </button>
-            <p class="fig-hint">Select the poster to view it full size.</p>
+            <video class="proj-video" controls playsinline preload="none" width="1920" height="1080" poster="images/trace-video-cover.webp" aria-label="One-minute animated overview of TRACE, no sound">
+              <source src="files/TRACE_video.mp4" type="video/mp4">
+              <a href="files/TRACE_video.mp4">Download the TRACE video</a>
+            </video>
+            <p class="fig-hint">TRACE in one minute (no sound).</p>
+            <div class="poster-row">
+              <button class="award-poster" data-full="images/poster-trace.webp" data-alt="Research poster: Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering" data-cap="Poster: Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering. NeurIPS 2026, Interpretability4Discovery Workshop." aria-label="Enlarge the poster: Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering">
+                <img src="images/poster-trace-thumb.webp" width="440" height="612" alt="">
+              </button>
+              <div>
+                <p><strong>NeurIPS 2026 poster</strong></p>
+                <p class="fig-hint">Select the poster to enlarge it, or <a href="files/TRACE_Poster_NeurIPS2026.pdf" target="_blank" rel="noopener">open the PDF</a>.</p>
+              </div>
+            </div>
           </div>
           <div>
-            <p class="proj-meta">NeurIPS 2026 workshop paper</p>
+            <p class="proj-meta">NeurIPS 2026 workshop paper and poster</p>
             <h3 class="display">TRACE: temporal risk-aware clustering</h3>
             <dl class="qa">
               <div><dt>Question</dt><dd>Patients reach the same diagnosis at different speeds and by different routes. Can we find patient groups that stay predictive without flattening those differences?</dd></div>
@@ -545,7 +560,7 @@ dialog button:hover{background:#E7EBF5}
               <p class="pub-title">Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering</p>
               <p class="pub-authors"><b>Asal Roudbari</b>, Pascal Van Hentenryck, Reza Zandehshahvar</p>
               <p class="pub-venue"><i>Interpretability4Discovery Workshop at NeurIPS</i>, 2026</p>
-              <div class="pub-meta"><span class="badge ok">Accepted</span><!-- <a href="ARXIV_URL" target="_blank" rel="noopener">Paper</a><a href="CODE_URL" target="_blank" rel="noopener">Code</a> --></div>
+              <div class="pub-meta"><span class="badge ok">Accepted</span><a href="https://www.medrxiv.org/content/10.64898/2026.10.18.26365169v2" target="_blank" rel="noopener">medRxiv preprint</a><!-- <a href="CODE_URL" target="_blank" rel="noopener">Code</a> --></div>
             </div>
           </li>
         </ul>
@@ -720,9 +735,17 @@ dialog button:hover{background:#E7EBF5}
           <button class="award-poster" data-open="#posterScoliosis" data-cap="Poster: Machine Learning for Personalized Risk Assessment in Idiopathic Scoliosis." aria-label="Enlarge the poster: Machine Learning for Personalized Risk Assessment in Idiopathic Scoliosis">
             <img src="images/poster-scoliosis-thumb.webp" width="520" height="347" alt="">
           </button>
-          <p>All four are for one piece of work, the poster <strong>&ldquo;Machine Learning for Personalized Risk Assessment in Idiopathic Scoliosis,&rdquo;</strong> with Shriners Children&rsquo;s. Select the poster to view it full size, or <a href="#research">read about the research</a>.</p>
+          <p>The four awards from 2025 and January 2026 are for one piece of work, the poster <strong>&ldquo;Machine Learning for Personalized Risk Assessment in Idiopathic Scoliosis,&rdquo;</strong> with Shriners Children&rsquo;s. Select the poster to view it full size, or <a href="#research">read about the research</a>.</p>
         </div>
         <ul class="tl">
+          <li>
+            <div class="logo medal"><svg aria-hidden="true"><use href="#i-medal"/></svg></div>
+            <div>
+              <div class="tl-head"><h3>Nominated, Thomas E. Whitecloud Award, Best Basic Science/Translational Research Paper</h3><span class="when">Dec 2026</span></div>
+              <p class="org">International Meeting on Advanced Spine Techniques (IMAST) 2027</p>
+              <p class="desc">For our growth cessation study. The winner will be announced after the presentation at IMAST.</p>
+            </div>
+          </li>
           <li>
             <div class="logo medal"><svg aria-hidden="true"><use href="#i-medal"/></svg></div>
             <div>
@@ -756,7 +779,7 @@ dialog button:hover{background:#E7EBF5}
     </section>
 
     <footer>
-      <span>&copy; <span id="yr">2026</span> Asal Roudbari. Last updated October 2026.</span>
+      <span>&copy; <span id="yr">2026</span> Asal Roudbari. Last updated December 2026.</span>
       <div class="prefs">
         <div class="row"><span>Theme</span>
           <span class="seg" id="themeSeg"><button data-theme-set="light">Light</button><button data-theme-set="dark">Dark</button></span></div>
@@ -817,7 +840,8 @@ dialog button:hover{background:#E7EBF5}
     btns.forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute(btnAttr))})});
     set(first); return set;
   }
-  wireSwitch('data-thread-set','data-thread','scoliosis');
+  var setThread=wireSwitch('data-thread-set','data-thread','scoliosis');
+  each('[data-goto-thread]',function(a){a.addEventListener('click',function(){setThread(a.getAttribute('data-goto-thread'))})});
   wireSwitch('data-exp','data-exp-list','research');
 
   /* ---------- Sections: one panel at a time, driven by the URL hash ---------- */
@@ -852,8 +876,10 @@ dialog button:hover{background:#E7EBF5}
   each('.poster-btn, .award-poster',function(b){
     if(!b.hasAttribute('aria-label')) b.setAttribute('aria-label','Enlarge: '+(b.getAttribute('data-cap')||'poster'));
     b.addEventListener('click',function(){
-      /* data-open points at the full-size image to show; otherwise use the button's own image */
-      var img=b.hasAttribute('data-open') ? document.querySelector(b.getAttribute('data-open')) : b.querySelector('img');
+      /* data-full names the full-size file; data-open points at a full-size image on the page;
+         otherwise use the button's own image */
+      var full=b.getAttribute('data-full');
+      var img=full ? {src:full,alt:b.getAttribute('data-alt')||''} : b.hasAttribute('data-open') ? document.querySelector(b.getAttribute('data-open')) : b.querySelector('img');
       vImg.src=img.currentSrc||img.src; vImg.alt=img.alt; vCap.textContent=b.getAttribute('data-cap')||'';
       if(viewer.showModal) viewer.showModal(); else window.open(vImg.src,'_blank');
     });

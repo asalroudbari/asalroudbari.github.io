@@ -20,7 +20,9 @@ Everything is in `index.html`, and each part is marked with a comment.
   (scoliosis, phenotyping, or earlier). Author names are written in full.
 - **Experience**: copy one `<li>` inside the Research, Leadership, Education, or Awards list.
 - **Photo**: replace `images/profile.jpg` (portrait crop, 4:5).
-- **CV**: replace `files/Asal_Roudbari_CV.pdf`, same file name.
+- **CV**: replace `files/AsalRoudbariCV_2026.pdf`, same file name.
+- **TRACE video and poster**: `files/TRACE_video.mp4` (cover: `images/trace-video-cover.webp`) and
+  `files/TRACE_Poster_NeurIPS2026.pdf` (images: `images/poster-trace.webp`, `images/poster-trace-thumb.webp`).
 - **Banner drawing**: search for `COHORTS` in the script. Each entry is one option in the "Cohort" control;
   copy an entry (and add a matching button in the HTML) to add another disease or feature.
 - **Colours and fonts**: the variables at the top of the `<style>` block.
@@ -28,7 +30,7 @@ Everything is in `index.html`, and each part is marked with a comment.
 ## Still to add
 
 - `images/logos/nodet.png` (about 200 px, square-ish). Until it exists, the initial "N" shows.
-- Paper and code links for the NeurIPS workshop paper: search for `ARXIV_URL`.
+- Code link for the NeurIPS workshop paper: search for `CODE_URL`.
 
 ## Logos
 
